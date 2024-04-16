@@ -26,6 +26,7 @@ JAR: Java application resource<br>
 The APK is the Android application package and package file format based on JAR file format
 that carries all the necessary program codes and files to install an application or another kind of
 software on an Android operating System.<br>
+It's not neccessary to build Log4Gravity, last .apk ready for installation purposes can be downloaded at: [https://github.com/lateral-search/Log4G/releases](https://github.com/lateral-search/Log4G/releases)<br>
  This software package has .apk as its filename extension.
 
 ### 2.2 Installation permissions settings:<br>
