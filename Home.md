@@ -52,9 +52,9 @@ Once installation has finished, the icon will appear in the app menu and also on
 
 ### 2.3 Step-by-step for installing Android APK on a device:<br>
 The method to install APK files is given below:<br>
-> 1.Copy the .apk into a device directory.<br>
-> 2.Execute the .apk<br>
-> 2.1 .If the system asks for “Package Installer / Verify and Install” choose Package Installer for quick installation.<br>
-> 3.Press “Install” button and the application will begin installing.<br>
-> 4.Execute the installed application and check if everything is working well.<br>
+ 1.Copy the .apk into a device directory.<br>
+ 2.Execute the .apk<br>
+ 2.1 .If the system asks for “Package Installer / Verify and Install” choose Package Installer for quick installation.<br>
+ 3.Press “Install” button and the application will begin installing.<br>
+ 4.Execute the installed application and check if everything is working well.<br>
 
