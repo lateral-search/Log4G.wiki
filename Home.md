@@ -32,6 +32,7 @@ software on an Android operating System.<br>
 Before installing an application via APK, it will be neccessary to enable “Install from Unknown
 Sources” setting from Settings menu. Note there could be a slight difference in where this
 setting is actually located on an Android device:<br>
+
 • On Android Gingerbread, Ice Cream Sandwich OS:<br>
 Open Settings >> Applications >> Install from Unknown Sources (Enable it)<br>
 • On Android Jelly Bean, KitKat, Lollipop, Marshmallow and Nougat:<br>
