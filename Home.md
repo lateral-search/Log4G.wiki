@@ -1,6 +1,6 @@
 Welcome to the Log4G wiki!
 
-#  Android Applications Installation Guide:
+#  Android Apps Installation Guide:
 
 ## Introduction:
 
