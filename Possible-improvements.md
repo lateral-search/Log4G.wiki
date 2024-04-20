@@ -1,4 +1,4 @@
-**Future Enhancements: Image Storage Strategy**
+**Image Storage Strategy**
 
 **Context:**
 
