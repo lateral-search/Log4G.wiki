@@ -3,7 +3,8 @@
 **Context:**
 
 Following the successful production launch of log4Gravity, several post-release modifications, bug fixes, and improvements were implemented. These refinements ensured stable and reliable performance during field deployments. However, with extended use, instances arose where the volume of collected data exceeded the application's design capacity. Notably, during the 2023 field work, the data volume significantly surpassed expectations, leading to data synchronization issues. 
-**In any case, adherence to the originally intended data processing limit per synchronization cycle will make normal the use and behavior of log4Gravity.**
+
+**_**In any case, adherence to the originally intended data processing limit per synchronization cycle will make normal the use and behavior of log4Gravity.**_**
 
 **Resolution:**
 
